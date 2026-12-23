@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F5458,100:389C9F&height=230&section=header&text=Tahmid%20Afsar%20Shapno&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Deputy%20Manager%20(Head%20of%20Dept)%20%7C%20Software%20PM%20%7C%20Business%20Innovation%20Leader&descAlignY=62&descSize=17&descColor=A7F3D0" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1200&color=389C9F&center=true&vCenter=true&random=false&width=760&height=45&lines=8%2B+Years+in+IT%2C+Software+Project+Management+%26+Digital+Transformation;Leading+ERP%2C+HRIS%2C+CRM%2C+GovTech%2C+IoT+%26+SaaS+Delivery;Agile%2C+Waterfall+%26+Hybrid+Governance+%7C+Business+Analysis;Turning+Complex+Business+Needs+into+Scalable+Software+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&pause=1200&color=389C9F&center=true&vCenter=true&random=false&width=760&height=45&lines=8%2B+Years+in+IT%2C+Software+Project+Management+%26+Digital+Transformation;Leading+ERP%2C+HRIS%2C+CRM%2C+GovTech%2C+IoT+%26+SaaS+Delivery;Agile%2C+Waterfall+%26+Hybrid+Governance+%7C+AI-Driven+PM;Turning+Complex+Business+Needs+into+Scalable+Software+Products" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -28,12 +28,12 @@ PROFILE:
   name           : "Tahmid Afsar Shapno"
   current_role   : "Deputy Manager (Head of Department) — Pakiza Software Limited"
   experience     : "8+ Years in IT, Software Project Management & Digital Transformation"
-  methodologies  : ["Agile", "Waterfall", "Hybrid Governance"]
+  methodologies  : ["Agile", "Waterfall", "Hybrid Governance", "AI-Assisted PM"]
   core_domains   : ["ERP", "HRIS & Payroll", "CRM", "GovTech", "IoT", "Fleet", "Marketplace", "SaaS"]
   teams_led      : ["PM", "Business Analysis", "Web", "Mobile", "Backend", "QA", "UI/UX", "Docs"]
   pm_bi_tools    : ["MS Project", "Power BI", "Figma", "Notion", "GitHub"]
   education      : ["PGD in Information Technology (JU)", "BSS (Stamford University Bangladesh)"]
-  certifications : ["PMP Training & Project Management Certification (Great Learning)"]
+  certifications : ["PMI (Generative AI & Prompt Engineering for PMs)", "PMP (Great Learning)", "Google Digital Marketing"]
 ```
 
 ---
@@ -62,7 +62,7 @@ PROFILE:
   <img src="https://img.shields.io/badge/Agile%20%26%20Scrum-1F5458?style=flat-square" />
   <img src="https://img.shields.io/badge/Business%20Analysis-389C9F?style=flat-square" />
   <img src="https://img.shields.io/badge/Risk%20%26%20Governance-1F5458?style=flat-square" />
-  <img src="https://img.shields.io/badge/Product%20Roadmapping-389C9F?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20for%20Project%20Managers-389C9F?style=flat-square" />
 </p>
 
 ---
@@ -228,11 +228,21 @@ PROFILE:
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education & Licenses / Certifications
 
+### Academic Background
 * **Post Graduate Diploma (PGD) in Information Technology** — *Jahangirnagar University* (2026)
 * **Bachelor of Social Science (BSS) in Journalism & Media Studies** — *Stamford University Bangladesh* (2021)
-* **Project Management Professional (PMP) Training & Certification** — *Great Learning* (2023 – 2024)
+
+### Licenses & Certifications
+
+| Certification | Issuing Organization | Issued | Credential ID |
+| :--- | :--- | :---: | :--- |
+| 🤖 **Talking to AI: Prompt Engineering for Project Managers** | Project Management Institute (PMI) | Dec 2026 | Verified Credential |
+| ✨ **Generative AI Overview for Project Managers** | Project Management Institute (PMI) | Nov 2026 | Verified Credential |
+| 📋 **Project Management Professional (PMP)** | Great Learning | Aug 2023 | – |
+| 📢 **LinkedIn Marketing Solutions Fundamentals** | LinkedIn | Jun 2022 | `7vicundzp38a` |
+| 🌐 **Google Digital Marketing** | Google Digital Garage | Mar 2022 | `GLD X53 595` |
 
 ---
 
